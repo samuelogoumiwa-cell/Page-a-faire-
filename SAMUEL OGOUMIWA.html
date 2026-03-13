@@ -1,0 +1,191 @@
+--<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Page</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        body {
+            background-color:wheat;
+            color:maroon;
+            line-height: 1.6;
+        }
+
+       
+        .header-banner {
+            display: flex;
+            height: 200px;
+            background: whitesmoke;
+            position: relative;
+            border-bottom: 1px solid:white;
+        }
+
+        .stripe { flex: 1; height: 100%; opacity: 0.5; }
+        .s-green { background-color:violet; }
+        .s-blue { background-color: blueviolet; } 
+        .s-cyan { background-color:royalblue; }
+        .s-orange { background-color: white; }
+
+        .brand-name {
+            position: absolute;
+            right: 40px;
+            bottom: 20px;
+            font-size: 3.5rem;
+            color: rgba(0,0,0,0.1);
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .nav-bar {
+            background-color: rgba(190, 16, 153, 0.267);
+            padding: 0 20px;
+        }
+
+        .nav-bar ul {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-bar li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .nav-bar li a:hover { background-color: hotpink; }
+
+       
+        .main-wrapper {
+            max-width: 1000px;
+            margin: 30px auto;
+            display: flex;
+            gap: 30px;
+            padding: 0 15px;
+        }
+
+        
+      
+
+        .block-card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .label {
+            display: inline-block;
+            background: #ff4757;
+            color: white;
+            padding: 4px 12px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .label.blue { background: #1e90ff; }
+
+        .block-card h2 { margin-bottom: 15px; color: #2f3542; }
+        .block-card p { color: #57606f; margin-bottom: 15px; }
+
+        .btn-link {
+            color: #1e90ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+       
+        .sidebar-area { flex: 1; }
+
+        .sidebar-widget {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-top: 5px solid #81ecec;
+        }
+
+        .sidebar-widget h3 {
+            font-size: 1.155rem;
+            margin-bottom: 15px;
+            border-bottom: 11px solid #b18989;
+            padding-bottom: 15px;
+        }
+
+        
+
+        
+        footer { text-align: center; padding: 40px; color: #3f3675; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="header-banner">
+        <div class="stripe s-green"></div>
+        <div class="stripe s-blue"></div>
+        <div class="stripe s-cyan"></div>
+        <div class="stripe s-orange"></div>
+        <div class="brand-name">pompage</div>
+    </header>
+
+    <nav class="nav-bar">
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Tous les Articles</a></li>
+            <li><a href="#">Ressources</a></li>
+            <li><a href="#">A propos</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-wrapper">
+        
+        <main class="content-area">
+            <div class="block-card">
+                <span class="label">Dernière eddition-15/11/2010</span>
+                <h2><em>penser mobile d'abord aide pour les décisions critiques lie par Luke Wroblewski</em></h2>
+                <p>dans la contunieté de l'article luke Wroblewski, nous explique que les bénefices d'une conception vers les Mobilles.</p>
+                <a href="lire l'article.html" >lire l'article</a>
+            </div>
+
+            <div class="block-card">
+                <span class="label green">Edditions précédentes</span>
+                <h2><em>Penser a mobile d'abord par luke Wroblewski</em></h2>
+                <p>La pluspart du temps, la version mobile d'un site ou d'une application web est conçue après la version dassique. voici trois bonne version de commencer par la version mobille.  <a href="lire l'article.html" >lire l'article</a></p>
+              
+                <h3><em>De la croie typographie pour le Web par Tim brown</em></h3>
+                  <a href="lire l'article.html" >lire l'article</a>
+            </div>
+        </main>
+
+        <aside class="sidebar-area">
+            <div class="sidebar-widget">
+                <span class="label green">Traduit ailleurs</span>
+                <h3><em><strong>longue vie au web</strong>par Tim Berners Lee</em></h3>
+                <p>22/11/2010 <<sir>> tim Berners lee, le pere du web a livree du magasine scientific...  <a href="lire l'article.html" >lire l'article</a></p></p>
+        
+            </div>
+
+           
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; OGOUMIWA Samuel</p>
+    </footer>
+
+</body>
+</html>
